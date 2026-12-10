@@ -1,0 +1,115 @@
+<!-- Gustavo Gonçalvers dos Santos -->
+ <!-- RM576061 -->
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Major Tech</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+  <div class="fundo"></div>
+
+  <div class="app">
+
+    <!-- MENU LATERAL -->
+    <aside class="menu" aria-label="Menu do usuário">
+
+      <div class="menu__perfil">
+
+        <img class="img menu__avatar" src="./imagens/major_coin.png" alt="Foto do usuário">
+
+        <p class="menu__usuario">Us_Rm576061</p>
+      </div>
+
+      <nav class="menu__lista" aria-label="Conta">
+        <button class="menu__item" type="button">Minha Conta</button>
+        <button class="menu__item" type="button">Central de segurança</button>
+      </nav>
+
+      <nav class="menu__lista menu__lista--base" aria-label="Opções">
+        <button class="menu__item" type="button">Configurações</button>
+        <button class="menu__item" type="button">Ajuda</button>
+        <button class="menu__item" type="button">sair</button>
+      </nav>
+
+    </aside>
+
+    <!--  CONTEUDO  -->
+    <main class="conteudo">
+
+      <section class="cards" aria-label="Resumo financeiro">
+
+        <article class="card">
+          <h2 class="card__titulo">SALDO</h2>
+          <div class="card__linha">
+            <span class="card__moeda">R$</span>
+            <span class="card__valor" role="img" aria-label="Valor oculto"></span>
+            <button class="botao-icone" type="button" aria-label="Mostrar ou ocultar o saldo">
+            <img class="img img-olho" src="./imagens/olho.png" alt="Mostrar ou ocultar o saldo">
+            </button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="card__titulo">INVESTIMENTOS</h2>
+          <div class="card__linha">
+            <span class="card__moeda">R$</span>
+            <span class="card__valor" role="img" aria-label="Valor oculto"></span>
+            <button class="botao-icone" type="button" aria-label="Mostrar ou ocultar os investimentos">
+            <img class="img img-olho" src="./imagens/olho.png" alt="Mostrar ou ocultar o saldo de investimentos">
+            </button>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Atalhos -->
+      <section class="atalhos" aria-label="Atalhos">
+
+        <div class="atalhos__lista">
+
+          <button class="atalho" type="button" aria-label="Pix">
+            <img class="img img-vazio"src="./imagens/pix.png" ></img>
+          </button>
+
+          <button class="atalho" type="button" aria-label="Código de barras">
+            <!-- não consegui uma imagem boa de códigos de barras então tive que improvisar assim -->
+            <img class="img img-vazio" src="./imagens/barras.png" alt="Código de barras">
+          </button>
+
+          <button class="atalho" type="button" aria-label="Código QR">
+            <img class="img img-vazio" src="./imagens/qr.png" alt="Código QR">
+          </button>
+
+          <button class="atalho" type="button" aria-label="Cofrinho">
+            <img class="img img-vazio" src="./imagens/cofrinho (1).png" alt="Cofrinho">
+          </button>
+
+          <button class="atalho" type="button" aria-label="Cartões">
+            <img class="img img-vazio" src="./imagens/cartoes (1).png" alt="Cartões">
+          </button>
+
+          <button class="atalho" type="button" aria-label="Lojas">
+            <img class="img img-vazio" src="./imagens/loja.png" alt="Lojas">
+          </button>
+
+        </div>
+      </section>
+
+      <button class="cursos" type="button">
+        <img class="img img-livro" src="./imagens/livro.png" alt="Central de cursos">
+        <span class="cursos__texto">Central de cursos</span>
+        <img class="img img-livro" src="./imagens/livro.png" alt="Central de cursos">
+      </button>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
